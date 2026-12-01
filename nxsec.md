@@ -1,5 +1,5 @@
 ## Proton K.E. and other tunings in Neutrino FSI 
-- In 2026: Richard Diurba, Steve Dytman, Matthew King, Yinrui Liu [Benchmarking Nucleon Production in Hadron Interactions Relevant for GeV-scale Neutrino Experiments](https://arxiv.org/abs/2609.22662)
+- In 2026: Richard Diurba, Steve Dytman, Matthew King, Yinrui Liu <br> [Benchmarking Nucleon Production in Hadron Interactions Relevant for GeV-scale Neutrino Experiments](https://arxiv.org/abs/2609.22662)
 - In 2026: Hemant Prasad, Jan T. Sobczyk, Rwik Dharmapal Banerjee, J. Luis Bonilla, Krzysztof M. Graczyk, and Beata E. Kowal  <br> [Fine-tuning final state interactions model
 in the NuWro Monte Carlo event generator](https://journals.aps.org/prd/pdf/10.1103/zsbh-z9td)
 - In 2025: Yinrui Liu, Laura Munteanu, Stephen Dolan <br> [The role of final-state interaction modeling in neutrino energy reconstruction and oscillation measurements](https://arxiv.org/abs/2511.03964)
