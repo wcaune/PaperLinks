@@ -5,6 +5,7 @@ photon detector for the DUNE Far Detector 1](https://link.springer.com/article/1
 
 
 ## Proton Decay
+- In 2026: Jaroslaw Nowak <br> [LUNAR: a Monte Carlo generator for bound-nucleon decay in liquid argon](https://arxiv.org/abs/2606.30872)
 - In 2025: MicroBooNE <br> [First Measurement of Charged Current Muon Neutrino-Induced K+ Production on
 Argon using the MicroBooNE Detector](https://arxiv.org/pdf/2503.00291)
 - In 2021: Christoph Alt, Balint Radics, André Rubbia <br> [Neural-network-driven proton decay sensitivity in the p→ν¯K+ channel using large liquid argon time projection chambers](https://arxiv.org/abs/2010.06552)
