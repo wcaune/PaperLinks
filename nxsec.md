@@ -20,6 +20,8 @@ with Study of Neutrino Interaction Eﬀects](https://www-he.scphys.kyoto-u.ac.jp
 - In 2012: Xilin Zhang and Brian D. Serot <br> [Coherent neutrino production of photons and pions in a chiral effective field theory for nuclei](https://journals.aps.org/prc/abstract/10.1103/PhysRevC.86.035504)
 
 ## DIS
+
+- In 2026: Paulina Hernandez-Sainz, Felix Kling, Jelle Koorn, Juan Rojo <br> [Event Generation for Neutrino and Muon DIS at the LHC](https://arxiv.org/abs/2610.16836)
 - In 2025: MINERvA <br> [Measurement of charged-current numu and anumu cross sections on hydrocarbon in a shallow
 inelastic scattering region](https://arxiv.org/pdf/2503.20043)
 - In 2022: GENIE <br>  [Hadronization model tuning in genie v3](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.105.012009)
