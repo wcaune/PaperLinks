@@ -17,7 +17,7 @@
 - In 2025: Jihong Huang, Shun Zhou <br> [Elastic Neutrino-electron Scattering at the One-loop Level
 in the Standard Model](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.111.033005)
 
-%## HNL 
+
 
 ## Large Dirac or Majorana Neutrino Magnetic Moments
 - In 2025: Christoph A. Ternes, Mariam Tórtola <br> [Neutrino magnetic moments: effective versus fundamental parameters](https://arxiv.org/abs/2505.02633)
