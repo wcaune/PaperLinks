@@ -32,6 +32,7 @@ in the Standard Model](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.11
 ## Ultralight, Sub-GeV scale Dark Matter or Dark Photon
 
 - In 2026: Xin-Qiang Li, Hai-Xing Lin, Jian Tang, and Sampsa Vihonen  <br> [Ultralight dark matter in long-baseline accelerator neutrino oscillations](https://journals.aps.org/prd/pdf/10.1103/twkz-l635)
+- In 2025: Vedran Brdar, Bhaskar Dutta, Wooyoung Jang, Doojin Kim, Ian M. Shoemaker, Zahra Tabrizi, Adrian Thompson, Jaehoon Yu<br>[Finding BSM Needles in Electromagnetic Haystacks at DUNE](https://arxiv.org/abs/2507.21228)
 - In 2025: D. Alonso-González, D. Cerdeño, P. Foldenauer, J. M. No <br> [GeV-scale thermal dark matter from dark photons:
 tightly constrained, yet allowed](https://arxiv.org/pdf/2507.11376)
 - In 2025: Koun Choi,  Doojin Kim, et al. <br> [New Physics Opportunities at Neutrino Facilities: BSM Physics at Accelerator, Atmospheric, and Reactor Neutrino Experiments](https://arxiv.org/pdf/2506.15306)
