@@ -21,6 +21,7 @@ with Study of Neutrino Interaction Eﬀects](https://www-he.scphys.kyoto-u.ac.jp
 
 ## DIS
 
+- In 2026: Richard Gran <br> [World average charged-current inclusive neutrino cross section from 6 to 200 GeV](https://arxiv.org/abs/2611.01435)
 - In 2026: Paulina Hernandez-Sainz, Felix Kling, Jelle Koorn, Juan Rojo <br> [Event Generation for Neutrino and Muon DIS at the LHC](https://arxiv.org/abs/2610.16836)
 - In 2025: MINERvA <br> [Measurement of charged-current numu and anumu cross sections on hydrocarbon in a shallow
 inelastic scattering region](https://arxiv.org/pdf/2503.20043)
