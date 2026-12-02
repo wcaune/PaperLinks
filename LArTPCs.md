@@ -1,9 +1,19 @@
-## LArTPCs
+# LArTPCs
 - In 2024: R. Álvarez-Garrote and others <br> [Measurement of the absolute efficiency of the X-ARAPUCA
 photon detector for the DUNE Far Detector 1](https://link.springer.com/article/10.1140/epjc/s10052-024-13393-2)
 - In 2019: Mônica Soares Nunes <br> [Impact of Electron Lifetime on Electromagnetic Shower Separation](https://inspirehep.net/literature/1832064)
 
+# Upward Going Electrons
 
+## MSW 
+
+- In 2021: Kevin J. Kelly, Pedro A. N. Machado, Ivan Martinez-Soler, Yuber F. Perez-Gonzalez <br> [DUNE atmospheric neutrinos: Earth Tomography](https://arxiv.org/abs/2110.00003)
+- In 2019:Christoph A. Ternes, Stefano Gariazzo, Rasmi Hajjar, Olga Mena, Michel Sorel, Mariam Tórtola <br> [Neutrino Mass Ordering at DUNE: an Extra ν-Bonus](https://arxiv.org/abs/1905.03589)
+
+## By the Sun and the Universe
+- In 1985: Joseph Silk, Keith Olive, Mark Srednicki <br> [The photino, the sun, and high-energy neutrinos](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.55.257)
+
+# Others
 ## Proton Decay
 - In 2026: Jaroslaw Nowak <br> [LUNAR: a Monte Carlo generator for bound-nucleon decay in liquid argon](https://arxiv.org/abs/2606.30872)
 - In 2025: MicroBooNE <br> [First Measurement of Charged Current Muon Neutrino-Induced K+ Production on
