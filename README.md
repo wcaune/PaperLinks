@@ -17,3 +17,5 @@ This repository is to remind myself to cite these papers.
 # Books
 
 - In 2027: Laura Baudis <br> [Introduction to Dark Matter: Evidence, Candidates, and Experimental Searches](https://link.springer.com/book/10.1007/978-3-032-28881-3)
+
+- ABAKCUS <br> [Free Math Textbooks](https://abakcus.com/book-lists/free-math-textbooks)
